@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Ankit's personal portfolio showcasing web development work, skills, and contact details."
+    />
+    <title>Ankit | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar container">
+        <a class="brand" href="#home">Ankit.</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <div class="nav-links" id="navMenu">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">☀️</button>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="hero container">
+        <div class="hero-content reveal">
+          <p class="eyebrow">Frontend Developer • UI Designer</p>
+          <h1>Hi, I’m Ankit — I build modern web experiences that feel effortless.</h1>
+          <p class="hero-text">
+            I turn ideas into polished products with thoughtful UX, responsive layouts, and a strong attention to detail.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">View Projects</a>
+            <a class="btn btn-secondary" href="#contact">Let’s Connect</a>
+          </div>
+          <ul class="social-links">
+            <li><a href="https://github.com" target="_blank" rel="noreferrer">GitHub</a></li>
+            <li><a href="https://linkedin.com" target="_blank" rel="noreferrer">LinkedIn</a></li>
+            <li><a href="mailto:ankit@example.com">Email</a></li>
+          </ul>
+        </div>
+
+        <div class="hero-card reveal">
+          <img
+            src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=900&q=80"
+            alt="Developer working on a laptop"
+          />
+          <div class="hero-stats">
+            <div>
+              <strong>4+</strong>
+              <span>Years crafting web UI</span>
+            </div>
+            <div>
+              <strong>20+</strong>
+              <span>Launches shipped</span>
+            </div>
+            <div>
+              <strong>100%</strong>
+              <span>Passion for clean design</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section container reveal">
+        <div class="section-heading">
+          <p class="eyebrow">About Me</p>
+          <h2>Design-minded developer focused on meaningful digital experiences.</h2>
+        </div>
+        <div class="about-grid">
+          <div class="card">
+            <p>
+              I’m a frontend developer who enjoys blending creativity with technology. My work focuses on creating interfaces that are fast,
+              accessible, and timeless.
+            </p>
+            <p>
+              From landing pages to product dashboards, I care about clarity, performance, and the details that make a site memorable.
+            </p>
+          </div>
+          <div class="card highlight-card">
+            <h3>What I care about</h3>
+            <ul>
+              <li>Clean, modern visual systems</li>
+              <li>Accessible and responsive builds</li>
+              <li>Fast loading experiences</li>
+              <li>Thoughtful user journeys</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section container reveal">
+        <div class="section-heading">
+          <p class="eyebrow">Skills</p>
+          <h2>Tools and technologies I use to bring ideas to life.</h2>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3>HTML & CSS</h3>
+            <p>Semantic structure and polished layouts.</p>
+          </div>
+          <div class="skill-card">
+            <h3>JavaScript</h3>
+            <p>Interactive components and dynamic user experiences.</p>
+          </div>
+          <div class="skill-card">
+            <h3>React</h3>
+            <p>Component-driven interfaces with scalable architecture.</p>
+          </div>
+          <div class="skill-card">
+            <h3>UI/UX</h3>
+            <p>Wireframing, prototyping, and user-centered design.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section container reveal">
+        <div class="section-heading">
+          <p class="eyebrow">Projects</p>
+          <h2>Selected work that blends design and performance.</h2>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card">
+            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80" alt="Dashboard project preview" />
+            <div class="project-content">
+              <h3>Insight Dashboard</h3>
+              <p>A responsive analytics dashboard with strong visual hierarchy and interactive charts.</p>
+              <div class="tags">
+                <span>React</span>
+                <span>Charts</span>
+                <span>UI</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=900&q=80" alt="E-commerce project preview" />
+            <div class="project-content">
+              <h3>Nova Store</h3>
+              <p>An elegant e-commerce experience tailored for mobile-first shopping and conversion.</p>
+              <div class="tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JS</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80" alt="Creative website project preview" />
+            <div class="project-content">
+              <h3>Studio Landing Page</h3>
+              <p>A polished marketing site with subtle animation, storytelling, and fast load times.</p>
+              <div class="tags">
+                <span>Animation</span>
+                <span>Design</span>
+                <span>Performance</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="section container reveal">
+        <div class="contact-card">
+          <div>
+            <p class="eyebrow">Contact</p>
+            <h2>Let’s build something meaningful together.</h2>
+            <p>
+              I’m available for freelance, collaborations, and full-time opportunities. Reach out and I’ll get back to you soon.
+            </p>
+          </div>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="mailto:ankit@example.com">Send an Email</a>
+            <a class="btn btn-secondary" href="https://www.linkedin.com" target="_blank" rel="noreferrer">Connect on LinkedIn</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 Ankit. Crafted with care.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
